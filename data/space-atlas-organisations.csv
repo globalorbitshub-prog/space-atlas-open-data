@@ -598,6 +598,7 @@ Protostar Labs,Startup,Croatia,Belišće,Europe,Avionics & Components; Software 
 Cyprus Space Exploration Organisation (CSEO),Non-profit,Cyprus,Nicosia,Europe,"Community, Education & Networks; Human Spaceflight & Life Support",https://spaceatlas.space/entity/cyprus-space-exploration-organisation-cseo
 Cyprus Space Research and Innovation Centre (C-SpaRC),Research Institution,Cyprus,Nicosia,Europe,"Satellites & Spacecraft; Human Spaceflight & Life Support; Community, Education & Networks",https://spaceatlas.space/entity/cyprus-space-research-and-innovation-centre-c-sparc
 ERATOSTHENES Centre of Excellence,Research Institution,Cyprus,Limassol,Europe,Earth Observation & Remote Sensing; Ground Systems & Infrastructure,https://spaceatlas.space/entity/eratosthenes-centre-of-excellence
+GEOFEM,Private Company,Cyprus,Nicosia,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/geofem
 Periopsis,Startup,Cyprus,Nicosia,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/periopsis
 ADVACAM s.r.o.,Private Company,Czech Republic,Prague,Europe,Avionics & Components; Human Spaceflight & Life Support,https://spaceatlas.space/entity/advacam-s-r-o
 Astronomical Institute of the Czech Academy of Sciences (ASU CAS),Research Institution,Czech Republic,Ondřejov,Europe,Space Resources & Exploration; Software & Data Analytics,https://spaceatlas.space/entity/astronomical-institute-of-the-czech-academy-of-sciences-asu-cas
@@ -1122,8 +1123,11 @@ GSSTI (Ghana),Government Agency,Ghana,Accra,Africa,Satellites & Spacecraft; Eart
 SPACEHUBS Africa,Non-profit,Ghana,Accra,Africa,"Community, Education & Networks; Media, Marketing & Communications",https://spaceatlas.space/entity/spacehubs-africa
 Adamant Composites Ltd.,Private Company,Greece,Rio (Patras),Europe,Manufacturing & Materials; Satellites & Spacecraft,https://spaceatlas.space/entity/adamant-composites-ltd
 AgroApps,Private Company,Greece,Thessaloniki,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/agroapps
+ARATOS Technologies S.A. (Aratos Group),Private Company,Greece,Palaio Faliro,Europe,Software & Data Analytics; Communications & Connectivity; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/aratos-technologies-s-a-aratos-group
 BEYOND Centre of EO Research and Satellite Remote Sensing (NOA),Research Institution,Greece,Athens,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/beyond-centre-of-eo-research-and-satellite-remote-sensing-noa
 Cloud Signals,Startup,Greece,Athens,Europe,Communications & Connectivity; Ground Systems & Infrastructure,https://spaceatlas.space/entity/cloud-signals
+"Department of Aerospace Science and Technology, National and Kapodistrian University of Athens (NKUA)",Academic Institution,Greece,Psachna,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/department-of-aerospace-science-and-technology-national-and-kapodistrian-university-of-athens-nkua
+"Digital Systems and Computer Architecture Laboratory (DSCAL), National and Kapodistrian University of Athens",Research Institution,Greece,Athens,Europe,Avionics & Components; Software & Data Analytics,https://spaceatlas.space/entity/digital-systems-and-computer-architecture-laboratory-dscal-national-and-kapodistrian-university-of-athens
 EMTECH SPACE,Private Company,Greece,Athens,Europe,Ground Systems & Infrastructure; Software & Data Analytics; Satellites & Spacecraft,https://spaceatlas.space/entity/emtech-space
 ESA BIC Greece,Incubator/Accelerator,Greece,Kifisia,Europe,"Community, Education & Networks; Finance, Insurance & Investment",https://spaceatlas.space/entity/esa-bic-greece
 Geosystems Hellas S.A.,Private Company,Greece,Athens,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/geosystems-hellas-s-a
@@ -1132,9 +1136,11 @@ Hellenic Technology of Robotics SA (HTR),Private Company,Greece,Athens,Europe,Ro
 HSC (Hellenic Space Center),Government Agency,Greece,Athens,Europe,Satellites & Spacecraft; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/hsc-hellenic-space-center
 INASCO Hellas,Private Company,Greece,Glyfada,Europe,Manufacturing & Materials; Satellites & Spacecraft; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/inasco-hellas
 "Institute for Astronomy, Astrophysics, Space Applications and Remote Sensing (IAASARS), National Observatory of Athens",Research Institution,Greece,Penteli,Europe,Earth Observation & Remote Sensing; Space Resources & Exploration; Software & Data Analytics,https://spaceatlas.space/entity/institute-for-astronomy-astrophysics-space-applications-and-remote-sensing-iaasars-national-observatory-of-athens
+Integrated Systems Development S.A. (ISD),Private Company,Greece,Maroussi,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/integrated-systems-development-s-a-isd
 LEO Space Photonics,Startup,Greece,Athens,Europe,Avionics & Components; Communications & Connectivity,https://spaceatlas.space/entity/leo-space-photonics
 Libre Space Foundation,Non-profit,Greece,Athens,Europe,"Ground Systems & Infrastructure; Community, Education & Networks; Satellites & Spacecraft",https://spaceatlas.space/entity/libre-space-foundation
 Lunar Cargo P.C.,Startup,Greece,Athens,Europe,Space Resources & Exploration; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/lunar-cargo-p-c
+Manteo AI,Startup,Greece,Athens,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/manteo-ai
 Planetek Hellas,Private Company,Greece,Athens,Europe,Earth Observation & Remote Sensing; Ground Systems & Infrastructure; Software & Data Analytics,https://spaceatlas.space/entity/planetek-hellas
 Prisma Electronics S.A.,Private Company,Greece,Alexandroupolis,Europe,Satellites & Spacecraft; Communications & Connectivity; Software & Data Analytics,https://spaceatlas.space/entity/prisma-electronics-s-a
 QRBIT,Startup,Greece,Athens,Europe,Communications & Connectivity; Avionics & Components; Software & Data Analytics,https://spaceatlas.space/entity/qrbit
@@ -1147,6 +1153,7 @@ Stellar Discoveries P.C.,Startup,Greece,Metamorfosi,Europe,Space Resources & Exp
 TELETEL S.A.,Private Company,Greece,Athens,Europe,Ground Systems & Infrastructure; Avionics & Components; Software & Data Analytics,https://spaceatlas.space/entity/teletel-s-a
 Terra Spatium S.A.,Private Company,Greece,Koropi,Europe,Ground Systems & Infrastructure; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/terra-spatium-s-a
 TotalView,Private Company,Greece,Peristeri,Europe,Earth Observation & Remote Sensing; Ground Systems & Infrastructure,https://spaceatlas.space/entity/totalview
+Trimsignal,Startup,Greece,Athens,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/trimsignal
 Twins Technologies,Startup,Greece,Chalandri,Europe,"Software & Data Analytics; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/twins-technologies
 "Laboratorio de Ingeniería Aeroespacial, Universidad del Valle de Guatemala (UVG)",Academic Institution,Guatemala,Guatemala City,Americas,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/laboratorio-de-ingenieria-aeroespacial-universidad-del-valle-de-guatemala-uvg
 "Facultad de Ciencias Espaciales (FACES), Universidad Nacional Autónoma de Honduras",Academic Institution,Honduras,Tegucigalpa,Americas,"Community, Education & Networks; Earth Observation & Remote Sensing; Space Resources & Exploration",https://spaceatlas.space/entity/facultad-de-ciencias-espaciales-faces-universidad-nacional-autonoma-de-honduras
@@ -1304,6 +1311,7 @@ Remondo,Startup,Israel,Ramat Gan,Asia,Earth Observation & Remote Sensing; Satell
 Space Communication Ltd (AMOS-Spacecom),Private Company,Israel,Ramat Gan,Asia,Communications & Connectivity,https://spaceatlas.space/entity/space-communication-ltd-amos-spacecom
 SpaceIL,Non-profit,Israel,Tel Aviv,Asia,"Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/spaceil
 WeSpace Technologies,Startup,Israel,Ra'anana,Asia,Space Resources & Exploration; Robotics & Automation,https://spaceatlas.space/entity/wespace-technologies
+AdapTronics S.r.l.,Startup,Italy,Bologna,Europe,Robotics & Automation; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/adaptronics-s-r-l
 Advanced Computer Systems A.C.S. (ACS),Private Company,Italy,Rome,Europe,Ground Systems & Infrastructure; Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/advanced-computer-systems-a-c-s-acs
 Aera Space S.r.l.,Private Company,Italy,Caserta,Europe,"Human Spaceflight & Life Support; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/aera-space-s-r-l
 Aerospazio Tecnologie,Testing Facility,Italy,Rapolano Terme,Europe,"Launch Vehicles & Propulsion; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/aerospazio-tecnologie
@@ -1311,15 +1319,19 @@ AIKO,Startup,Italy,Turin,Europe,Software & Data Analytics; Satellites & Spacecra
 ALI – Aerospace Laboratory for Innovative Components S.p.A. (ALI),Private Company,Italy,Naples,Europe,In-Orbit Services & Sustainability; Human Spaceflight & Life Support; Satellites & Spacecraft,https://spaceatlas.space/entity/ali-aerospace-laboratory-for-innovative-components-s-p-a-ali
 Alma Sistemi,Private Company,Italy,Guidonia Montecelio,Europe,"Ground Systems & Infrastructure; Manufacturing & Materials; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/alma-sistemi
 ALTEC – Aerospace Logistics Technology Engineering Company,Private Company,Italy,Turin,Europe,Human Spaceflight & Life Support; Ground Systems & Infrastructure; Space Resources & Exploration,https://spaceatlas.space/entity/altec-aerospace-logistics-technology-engineering-company
+Angelantoni Test Technologies S.r.l. (ACS),Private Company,Italy,Massa Martana,Europe,Ground Systems & Infrastructure; Manufacturing & Materials,https://spaceatlas.space/entity/angelantoni-test-technologies-s-r-l-acs
 ANSER – Aeronautics and Space in Emilia-Romagna,Industry Association,Italy,Castel Bolognese,Europe,"Community, Education & Networks; Manufacturing & Materials",https://spaceatlas.space/entity/anser-aeronautics-and-space-in-emilia-romagna
 Antech Space S.r.l.,Private Company,Italy,San Pietro Clarenza,Europe,Ground Systems & Infrastructure; Communications & Connectivity,https://spaceatlas.space/entity/antech-space-s-r-l
 Apogeo Space,Startup,Italy,Brescia,Europe,Communications & Connectivity; Satellites & Spacecraft,https://spaceatlas.space/entity/apogeo-space
 ARCA Dynamics,Startup,Italy,Rome,Europe,In-Orbit Services & Sustainability; Satellites & Spacecraft,https://spaceatlas.space/entity/arca-dynamics
+Arescosmo S.p.A.,Private Company,Italy,Aprilia,Europe,Manufacturing & Materials; Human Spaceflight & Life Support; Ground Systems & Infrastructure,https://spaceatlas.space/entity/arescosmo-s-p-a
 Aresys,Private Company,Italy,Milan,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/aresys
 Argotec,Private Company,Italy,Turin,Europe,Satellites & Spacecraft; Avionics & Components,https://spaceatlas.space/entity/argotec
 Arpsoft S.r.l.,Private Company,Italy,Rome,Europe,"Consulting, Advisory & Assurance; Software & Data Analytics; Ground Systems & Infrastructure",https://spaceatlas.space/entity/arpsoft-s-r-l
 ASI (Agenzia Spaziale Italiana),Government Agency,Italy,Rome,Europe,Satellites & Spacecraft; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/asi-agenzia-spaziale-italiana
 Associazione delle Imprese per le Attività Spaziali (AIPAS),Industry Association,Italy,Rome,Europe,"Community, Education & Networks; Legal, Policy & Regulatory",https://spaceatlas.space/entity/associazione-delle-imprese-per-le-attivita-spaziali-aipas
+Associazione Italiana di Aeronautica e Astronautica (AIDAA),Non-profit,Italy,Rome,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/associazione-italiana-di-aeronautica-e-astronautica-aidaa
+"ASTRA Team, Politecnico di Torino",Non-profit,Italy,Turin,Europe,"Space Resources & Exploration; Robotics & Automation; Community, Education & Networks",https://spaceatlas.space/entity/astra-team-politecnico-di-torino
 Astradyne,Startup,Italy,Bari,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/astradyne
 AstronautiNEWS,Media & Publications,Italy,,Europe,"Media, Marketing & Communications; Community, Education & Networks",https://spaceatlas.space/entity/astronautinews
 Astrospace.it,Media & Publications,Italy,,Europe,"Media, Marketing & Communications",https://spaceatlas.space/entity/astrospace-it
@@ -1328,18 +1340,31 @@ Axipiter S.r.l.,Startup,Italy,Rome,Europe,Earth Observation & Remote Sensing; Na
 Capsule Corporation S.r.l. (Capsule Space),Startup,Italy,Milan,Europe,Launch Vehicles & Propulsion; Satellites & Spacecraft,https://spaceatlas.space/entity/capsule-corporation-s-r-l-capsule-space
 "Centro di Ateneo di Studi e Attività Spaziali ""Giuseppe Colombo"" (CISAS), University of Padova",Academic Institution,Italy,Padua,Europe,"Space Resources & Exploration; Avionics & Components; Community, Education & Networks",https://spaceatlas.space/entity/centro-di-ateneo-di-studi-e-attivita-spaziali-giuseppe-colombo-cisas-university-of-padova
 Centro Italiano Ricerche Aerospaziali (CIRA),Research Institution,Italy,Capua,Europe,Launch Vehicles & Propulsion; Satellites & Spacecraft; Manufacturing & Materials,https://spaceatlas.space/entity/centro-italiano-ricerche-aerospaziali-cira
+"Civico Planetario ""Ulrico Hoepli"" di Milano",Non-profit,Italy,Milan,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/civico-planetario-ulrico-hoepli-di-milano
 Cluster Tecnologico Nazionale Aerospazio (CTNA),Industry Association,Italy,Rome,Europe,"Community, Education & Networks; Legal, Policy & Regulatory",https://spaceatlas.space/entity/cluster-tecnologico-nazionale-aerospazio-ctna
 D-Orbit,Private Company,Italy,Fino Mornasco,Europe,In-Orbit Services & Sustainability; Satellites & Spacecraft,https://spaceatlas.space/entity/d-orbit
+DBSpace S.r.l.,Startup,Italy,Genoa,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/dbspace-s-r-l
+"Deep-space Astrodynamics Research & Technology (DART) Lab, Politecnico di Milano",Research Institution,Italy,Milan,Europe,Satellites & Spacecraft; Software & Data Analytics; Space Resources & Exploration,https://spaceatlas.space/entity/deep-space-astrodynamics-research-technology-dart-lab-politecnico-di-milano
+Distretto Aerospaziale della Sardegna (DASS),Industry Association,Italy,Cagliari,Europe,"Community, Education & Networks; Space Resources & Exploration",https://spaceatlas.space/entity/distretto-aerospaziale-della-sardegna-dass
 Distretto Aerospaziale Piemonte (DAP),Industry Association,Italy,Turin,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/distretto-aerospaziale-piemonte-dap
 Distretto Tecnologico Aerospaziale (DTA),Industry Association,Italy,Brindisi,Europe,"Community, Education & Networks; Earth Observation & Remote Sensing",https://spaceatlas.space/entity/distretto-tecnologico-aerospaziale-dta
 Distretto Tecnologico Aerospaziale della Campania (DAC),Industry Association,Italy,Naples,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/distretto-tecnologico-aerospaziale-della-campania-dac
 Ecosmic,Startup,Italy,Turin,Europe,In-Orbit Services & Sustainability; Software & Data Analytics,https://spaceatlas.space/entity/ecosmic
 Elital S.r.l.,Private Company,Italy,L'Aquila,Europe,Ground Systems & Infrastructure; Satellites & Spacecraft,https://spaceatlas.space/entity/elital-s-r-l
+Eoliann S.r.l. Società Benefit,Startup,Italy,Turin,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/eoliann-s-r-l-societa-benefit
 "ESA BIC Lazio (Spazio Attivo Roma Tecnopolo, Lazio Innova)",Incubator/Accelerator,Italy,Rome,Europe,"Finance, Insurance & Investment; Community, Education & Networks",https://spaceatlas.space/entity/esa-bic-lazio-spazio-attivo-roma-tecnopolo-lazio-innova
 ESA BIC Turin,Incubator/Accelerator,Italy,Turin,Europe,"Community, Education & Networks; Finance, Insurance & Investment",https://spaceatlas.space/entity/esa-bic-turin
 ESYEN S.r.l.,Private Company,Italy,Rome,Europe,Ground Systems & Infrastructure,https://spaceatlas.space/entity/esyen-s-r-l
+Euro.Soft S.r.l.,Private Company,Italy,Naples,Europe,Ground Systems & Infrastructure; Software & Data Analytics; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/euro-soft-s-r-l
+Evolunar,Startup,Italy,Turin,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/evolunar
 Exprivia,Private Company,Italy,Molfetta,Europe,Ground Systems & Infrastructure; Software & Data Analytics,https://spaceatlas.space/entity/exprivia
+FAST Aerospace S.r.l.,Startup,Italy,Milan,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/fast-aerospace-s-r-l
+Fluid Wire Robotics S.r.l. (FWR),Startup,Italy,Pisa,Europe,Robotics & Automation; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/fluid-wire-robotics-s-r-l-fwr
+Fondazione E. Amaldi,Non-profit,Italy,Rome,Europe,"Community, Education & Networks; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/fondazione-e-amaldi
+Fondazione GAL Hassin – Centro Internazionale per le Scienze Astronomiche,Non-profit,Italy,Isnello,Europe,"In-Orbit Services & Sustainability; Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/fondazione-gal-hassin-centro-internazionale-per-le-scienze-astronomiche
+Free Astronomy Magazine (l'Astrofilo) – Astro Publishing,Media & Publications,Italy,,Europe,"Media, Marketing & Communications",https://spaceatlas.space/entity/free-astronomy-magazine-l-astrofilo-astro-publishing
 GAUSS Srl (Group of Astrodynamics for the Use of Space Systems),Private Company,Italy,Rome,Europe,Satellites & Spacecraft; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/gauss-srl-group-of-astrodynamics-for-the-use-of-space-systems
+Geomatics Research & Development S.r.l. (GReD),Private Company,Italy,Lomazzo,Europe,Navigation & Positioning; Software & Data Analytics,https://spaceatlas.space/entity/geomatics-research-development-s-r-l-gred
 GMSPAZIO,Private Company,Italy,Rome,Europe,Software & Data Analytics; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/gmspazio
 GRIDDIT S.r.l.,Startup,Italy,Rome,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/griddit-s-r-l
 Grottaglie Spaceport (Taranto-Grottaglie Airport),Spaceport/Launch Site,Italy,Grottaglie,Europe,Ground Systems & Infrastructure; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/grottaglie-spaceport-taranto-grottaglie-airport
@@ -1347,9 +1372,21 @@ Guizzo Space S.r.l.,Private Company,Italy,San Vito al Tagliamento,Europe,Ground 
 HIPPARCOS,Startup,Italy,Turin,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/hipparcos
 I-Conomy S.r.l.,Private Company,Italy,Livorno,Europe,Avionics & Components,https://spaceatlas.space/entity/i-conomy-s-r-l
 IMT srl,Private Company,Italy,Rome,Europe,Satellites & Spacecraft; Avionics & Components; Communications & Connectivity,https://spaceatlas.space/entity/imt-srl
+INAF – Osservatorio Astrofisico di Arcetri (INAF-OAA),Research Institution,Italy,Florence,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/inaf-osservatorio-astrofisico-di-arcetri-inaf-oaa
+INAF – Osservatorio Astrofisico di Torino (INAF-OATo),Research Institution,Italy,Pino Torinese,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/inaf-osservatorio-astrofisico-di-torino-inaf-oato
+INAF – Osservatorio Astronomico di Brera (INAF-OAB),Research Institution,Italy,Milan,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/inaf-osservatorio-astronomico-di-brera-inaf-oab
+INAF – Osservatorio Astronomico di Padova (INAF-OAPd),Research Institution,Italy,Padua,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/inaf-osservatorio-astronomico-di-padova-inaf-oapd
+INAF – Osservatorio Astronomico di Trieste (INAF-OATs),Research Institution,Italy,Trieste,Europe,Space Resources & Exploration; Software & Data Analytics,https://spaceatlas.space/entity/inaf-osservatorio-astronomico-di-trieste-inaf-oats
+INAF – Osservatorio di Astrofisica e Scienza dello Spazio di Bologna (INAF-OAS),Research Institution,Italy,Bologna,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/inaf-osservatorio-di-astrofisica-e-scienza-dello-spazio-di-bologna-inaf-oas
+"Infini.to – Planetario di Torino, Museo dell'Astronomia e dello Spazio ""Attilio Ferrari""",Non-profit,Italy,Pino Torinese,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/infini-to-planetario-di-torino-museo-dell-astronomia-e-dello-spazio-attilio-ferrari
+IngeniArs S.r.l.,Private Company,Italy,Pisa,Europe,Avionics & Components,https://spaceatlas.space/entity/ingeniars-s-r-l
+Involve Space S.r.l.,Startup,Italy,Canzo,Europe,Earth Observation & Remote Sensing; Communications & Connectivity,https://spaceatlas.space/entity/involve-space-s-r-l
 IpaziaSpace S.r.l.,Startup,Italy,Arzignano,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/ipaziaspace-s-r-l
 Istituto di Astrofisica e Planetologia Spaziali (INAF-IAPS),Research Institution,Italy,Rome,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/istituto-di-astrofisica-e-planetologia-spaziali-inaf-iaps
 Istituto di Astrofisica Spaziale e Fisica Cosmica di Milano (INAF-IASF Milano),Research Institution,Italy,Milan,Europe,Space Resources & Exploration; Avionics & Components; Software & Data Analytics,https://spaceatlas.space/entity/istituto-di-astrofisica-spaziale-e-fisica-cosmica-di-milano-inaf-iasf-milano
+Istituto di Astrofisica Spaziale e Fisica Cosmica di Palermo (INAF-IASF Palermo),Research Institution,Italy,Palermo,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/istituto-di-astrofisica-spaziale-e-fisica-cosmica-di-palermo-inaf-iasf-palermo
+Istituto Nazionale di Astrofisica (INAF),Government Agency,Italy,Rome,Europe,Space Resources & Exploration; Satellites & Spacecraft,https://spaceatlas.space/entity/istituto-nazionale-di-astrofisica-inaf
+Istituto per il Rilevamento Elettromagnetico dell'Ambiente (CNR-IREA),Research Institution,Italy,Naples,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/istituto-per-il-rilevamento-elettromagnetico-dell-ambiente-cnr-irea
 Justonearth S.r.l. (JOE),Startup,Italy,Rome,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/justonearth-s-r-l-joe
 Kayser Italia,Private Company,Italy,Livorno,Europe,Human Spaceflight & Life Support; Satellites & Spacecraft; Avionics & Components,https://spaceatlas.space/entity/kayser-italia
 Kurs Orbital,Startup,Italy,Turin,Europe,In-Orbit Services & Sustainability; Avionics & Components,https://spaceatlas.space/entity/kurs-orbital
@@ -1365,22 +1402,45 @@ MEEO (Meteorological Environmental Earth Observation),Private Company,Italy,Ferr
 MESPAC,Startup,Italy,Turin,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/mespac
 Nautilus Navigation in Space,Startup,Italy,Bologna,Europe,Navigation & Positioning; Software & Data Analytics; Satellites & Spacecraft,https://spaceatlas.space/entity/nautilus-navigation-in-space
 NaviGate S.r.l.,Startup,Italy,Rome,Europe,Navigation & Positioning; Software & Data Analytics,https://spaceatlas.space/entity/navigate-s-r-l
+"NavSAS – Navigation Signal Analysis and Simulation Group, Politecnico di Torino",Research Institution,Italy,Turin,Europe,Navigation & Positioning,https://spaceatlas.space/entity/navsas-navigation-signal-analysis-and-simulation-group-politecnico-di-torino
 Novaeka S.r.l.,Private Company,Italy,Padova,Europe,Launch Vehicles & Propulsion; Ground Systems & Infrastructure,https://spaceatlas.space/entity/novaeka-s-r-l
 NPC Spacemind,Private Company,Italy,Imola,Europe,Satellites & Spacecraft; Avionics & Components; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/npc-spacemind
+Nurjana Technologies S.r.l.,Private Company,Italy,Elmas,Europe,Ground Systems & Infrastructure; Software & Data Analytics,https://spaceatlas.space/entity/nurjana-technologies-s-r-l
 Officina Stellare,Private Company,Italy,Sarcedo,Europe,Avionics & Components; Earth Observation & Remote Sensing; Manufacturing & Materials,https://spaceatlas.space/entity/officina-stellare
+ORiS,Startup,Italy,Turin,Europe,In-Orbit Services & Sustainability; Satellites & Spacecraft,https://spaceatlas.space/entity/oris
+Osmium Italy S.r.l.,Startup,Italy,Turin,Europe,Software & Data Analytics; Avionics & Components,https://spaceatlas.space/entity/osmium-italy-s-r-l
+Osservatorio Astrofisico di Catania (INAF-OACT),Research Institution,Italy,Catania,Europe,Space Resources & Exploration,https://spaceatlas.space/entity/osservatorio-astrofisico-di-catania-inaf-oact
+Osservatorio Astronomico della Regione Autonoma Valle d'Aosta e Planetario di Lignan (OAVdA),Non-profit,Italy,Nus,Europe,"Community, Education & Networks; Space Resources & Exploration",https://spaceatlas.space/entity/osservatorio-astronomico-della-regione-autonoma-valle-d-aosta-e-planetario-di-lignan-oavda
+Osservatorio Astronomico di Cagliari (INAF-OAC),Research Institution,Italy,Selargius,Europe,Ground Systems & Infrastructure; Space Resources & Exploration,https://spaceatlas.space/entity/osservatorio-astronomico-di-cagliari-inaf-oac
+"Osservatorio Space Economy, Politecnico di Milano School of Management",Research Institution,Italy,Milan,Europe,"Consulting, Advisory & Assurance; Community, Education & Networks",https://spaceatlas.space/entity/osservatorio-space-economy-politecnico-di-milano-school-of-management
 Passione Astronomia,Media & Publications,Italy,,Europe,"Media, Marketing & Communications; Community, Education & Networks",https://spaceatlas.space/entity/passione-astronomia
 Picosats,Startup,Italy,Trieste,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/picosats
+Planetario di Roma,Non-profit,Italy,Rome,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/planetario-di-roma
 Planetek Italia,Private Company,Italy,Bari,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/planetek-italia
+PoliSpace,Non-profit,Italy,Milan,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/polispace
+PoliTo Rocket Team,Non-profit,Italy,Turin,Europe,"Launch Vehicles & Propulsion; Community, Education & Networks",https://spaceatlas.space/entity/polito-rocket-team
 Primo Space Fund (Primo Capital SGR),Private Company,Italy,Milan,Europe,"Finance, Insurance & Investment",https://spaceatlas.space/entity/primo-space-fund-primo-capital-sgr
+Qascom S.r.l.,Private Company,Italy,Bassano del Grappa,Europe,Navigation & Positioning; Avionics & Components,https://spaceatlas.space/entity/qascom-s-r-l
+REA Space S.r.l.,Startup,Italy,Fasano,Europe,Human Spaceflight & Life Support,https://spaceatlas.space/entity/rea-space-s-r-l
 Rete Innovativa Regionale Aerospace Innovation and Research (RIR AIR),Industry Association,Italy,Venice,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/rete-innovativa-regionale-aerospace-innovation-and-research-rir-air
 RF Microtech S.r.l.,Private Company,Italy,Perugia,Europe,Avionics & Components; Communications & Connectivity,https://spaceatlas.space/entity/rf-microtech-s-r-l
+RomARS S.r.l. (Application Research Systems),Startup,Italy,Rome,Europe,Communications & Connectivity; Software & Data Analytics,https://spaceatlas.space/entity/romars-s-r-l-application-research-systems
+Sapienza Aerospace Student Association (SASA),Non-profit,Italy,Rome,Europe,"Launch Vehicles & Propulsion; Community, Education & Networks",https://spaceatlas.space/entity/sapienza-aerospace-student-association-sasa
 SatEnlight S.r.l.,Startup,Italy,Milan,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/satenlight-s-r-l
+"Scuola di Ingegneria Aerospaziale (SIA), Sapienza Università di Roma",Academic Institution,Italy,Rome,Europe,"Community, Education & Networks; Satellites & Spacecraft",https://spaceatlas.space/entity/scuola-di-ingegneria-aerospaziale-sia-sapienza-universita-di-roma
 Serco Italia,Private Company,Italy,Frascati,Europe,Ground Systems & Infrastructure; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/serco-italia
+Sicilsat Communications S.r.l.,Private Company,Italy,Pedara,Europe,Communications & Connectivity; Ground Systems & Infrastructure; Avionics & Components,https://spaceatlas.space/entity/sicilsat-communications-s-r-l
 Sidereus Space Dynamics,Startup,Italy,Salerno,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/sidereus-space-dynamics
 SITAEL,Private Company,Italy,Mola di Bari,Europe,Avionics & Components; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/sitael
+Skyward Experimental Rocketry,Academic Institution,Italy,Milan,Europe,"Launch Vehicles & Propulsion; Community, Education & Networks",https://spaceatlas.space/entity/skyward-experimental-rocketry
+Società Aerospaziale Mediterranea (SAM),Industry Association,Italy,Naples,Europe,"Community, Education & Networks; Manufacturing & Materials",https://spaceatlas.space/entity/societa-aerospaziale-mediterranea-sam
+Sòphia High Tech S.r.l.,Private Company,Italy,Somma Vesuviana,Europe,Manufacturing & Materials; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/sophia-high-tech-s-r-l
+"Space Economy Evolution Lab (SEE Lab), SDA Bocconi School of Management",Research Institution,Italy,Milan,Europe,"Legal, Policy & Regulatory; Community, Education & Networks",https://spaceatlas.space/entity/space-economy-evolution-lab-see-lab-sda-bocconi-school-of-management
 Space Factory,Startup,Italy,Naples,Europe,In-Orbit Services & Sustainability; Human Spaceflight & Life Support,https://spaceatlas.space/entity/space-factory
 Space It Up,Research Institution,Italy,Turin,Europe,Space Resources & Exploration; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/space-it-up
+"Space Propulsion Laboratory (SPLab), Politecnico di Milano",Research Institution,Italy,Milan,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/space-propulsion-laboratory-splab-politecnico-di-milano
 Space Renaissance International (SRI),Advocacy,Italy,Fino Mornasco,Europe,"Community, Education & Networks; Space Resources & Exploration",https://spaceatlas.space/entity/space-renaissance-international-sri
+"Space Systems Laboratory, University of Pisa",Research Institution,Italy,Pisa,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/space-systems-laboratory-university-of-pisa
 Space V S.r.l.,Startup,Italy,Genoa,Europe,Human Spaceflight & Life Support; Space Resources & Exploration,https://spaceatlas.space/entity/space-v-s-r-l
 SpacEarth Technology,Startup,Italy,Rome,Europe,Navigation & Positioning; Software & Data Analytics,https://spaceatlas.space/entity/spacearth-technology
 SpaceDyS (Space Dynamics Services),Private Company,Italy,Cascina,Europe,Software & Data Analytics; In-Orbit Services & Sustainability; Space Resources & Exploration,https://spaceatlas.space/entity/spacedys-space-dynamics-services
@@ -1388,13 +1448,18 @@ SpaceEconomy360,Media & Publications,Italy,Milan,Europe,"Media, Marketing & Comm
 SpaceMotionery srl,Startup,Italy,Turin,Europe,"Ground Systems & Infrastructure; Community, Education & Networks",https://spaceatlas.space/entity/spacemotionery-srl
 ST4I – Space Technologies for Innovation S.r.l.,Startup,Italy,Rome,Europe,Avionics & Components; Communications & Connectivity,https://spaceatlas.space/entity/st4i-space-technologies-for-innovation-s-r-l
 Stellar Project,Startup,Italy,Padua,Europe,Communications & Connectivity; Avionics & Components; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/stellar-project
+SunCubes S.r.l.,Startup,Italy,Milan,Europe,In-Orbit Services & Sustainability; Communications & Connectivity,https://spaceatlas.space/entity/suncubes-s-r-l
 T4i – Technology for Propulsion and Innovation,Startup,Italy,Padova,Europe,Launch Vehicles & Propulsion; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/t4i-technology-for-propulsion-and-innovation
+"Team DIANA, Politecnico di Torino",Non-profit,Italy,Turin,Europe,"Robotics & Automation; Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/team-diana-politecnico-di-torino
 Techno System Developments (TSD Space),Private Company,Italy,Pozzuoli,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/techno-system-developments-tsd-space
 TekRevolution S.r.l.,Startup,Italy,Pomigliano d'Arco,Europe,"Satellites & Spacecraft; Manufacturing & Materials; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/tekrevolution-s-r-l
 Telespazio,Private Company,Italy,Rome,Europe,Ground Systems & Infrastructure; Communications & Connectivity; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/telespazio
 TEMIS,Private Company,Italy,Corbetta,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/temis
+Terradue S.r.l.,Private Company,Italy,Rome,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/terradue-s-r-l
 Theia Sense S.r.l.,Startup,Italy,Turin,Europe,Avionics & Components,https://spaceatlas.space/entity/theia-sense-s-r-l
+Titan4 S.r.l.,Startup,Italy,Rome,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/titan4-s-r-l
 Tyvak International,Private Company,Italy,Turin,Europe,Satellites & Spacecraft,https://spaceatlas.space/entity/tyvak-international
+Unione Astrofili Italiani (UAI),Non-profit,Italy,Rocca di Papa,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/unione-astrofili-italiani-uai
 VersoSat S.r.l.,Startup,Italy,Brindisi,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/versosat-s-r-l
 VOLTA Structural Energy,Startup,Italy,Lomazzo,Europe,Avionics & Components; Manufacturing & Materials,https://spaceatlas.space/entity/volta-structural-energy
 Zero Gravity Works S.r.l.,Startup,Italy,Milan,Europe,Manufacturing & Materials; Human Spaceflight & Life Support,https://spaceatlas.space/entity/zero-gravity-works-s-r-l
@@ -1575,6 +1640,7 @@ MYSA (Malaysian Space Agency),Government Agency,Malaysia,Kuala Lumpur,Asia,Earth
 SpaceIn Sdn Bhd,Startup,Malaysia,Nibong Tebal,Asia,Satellites & Spacecraft; Communications & Connectivity,https://spaceatlas.space/entity/spacein-sdn-bhd
 "Astrionics Research Group, University of Malta",Academic Institution,Malta,Msida,Europe,Satellites & Spacecraft; Avionics & Components; Ground Systems & Infrastructure,https://spaceatlas.space/entity/astrionics-research-group-university-of-malta
 "Institute of Space Sciences and Astronomy (ISSA), University of Malta",Academic Institution,Malta,Msida,Europe,"Space Resources & Exploration; In-Orbit Services & Sustainability; Community, Education & Networks",https://spaceatlas.space/entity/institute-of-space-sciences-and-astronomy-issa-university-of-malta
+The Astronomical Society of Malta (ASM),Non-profit,Malta,Msida,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/the-astronomical-society-of-malta-asm
 Xjenza Malta,Government Agency,Malta,Kalkara,Europe,"Legal, Policy & Regulatory; Finance, Insurance & Investment; Community, Education & Networks",https://spaceatlas.space/entity/xjenza-malta
 MRIC (Mauritius Research and Innovation Council),Government Agency,Mauritius,Port Louis,Africa,Earth Observation & Remote Sensing; Satellites & Spacecraft,https://spaceatlas.space/entity/mric-mauritius-research-and-innovation-council
 AEM (Mexican Space Agency),Government Agency,Mexico,Mexico City,Americas,Satellites & Spacecraft; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/aem-mexican-space-agency

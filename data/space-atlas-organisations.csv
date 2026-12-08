@@ -211,12 +211,16 @@ Space Agency of the Republic of Azerbaijan (Azercosmos),Government Agency,Azerba
 BSA (Bahrain Space Agency),Government Agency,Bahrain,Manama,Asia,Satellites & Spacecraft; Communications & Connectivity,https://spaceatlas.space/entity/bsa-bahrain-space-agency
 Bangladesh Satellite Company Limited (BSCL),Private Company,Bangladesh,Dhaka,Asia,Communications & Connectivity; Satellites & Spacecraft,https://spaceatlas.space/entity/bangladesh-satellite-company-limited-bscl
 Bangladesh Space Research and Remote Sensing Organization (SPARRSO),Government Agency,Bangladesh,Dhaka,Asia,Earth Observation & Remote Sensing,https://spaceatlas.space/entity/bangladesh-space-research-and-remote-sensing-organization-sparrso
+Advanced Mechanical and Optical Systems (AMOS),Private Company,Belgium,Angleur (Liège),Europe,Avionics & Components; Manufacturing & Materials,https://spaceatlas.space/entity/advanced-mechanical-and-optical-systems-amos
 Aerospacelab,Startup,Belgium,Mont-Saint-Guibert,Europe,Satellites & Spacecraft; Earth Observation & Remote Sensing; Manufacturing & Materials,https://spaceatlas.space/entity/aerospacelab
 ALSO Space,Private Company,Belgium,Brussels,Europe,"Consulting, Advisory & Assurance; Media, Marketing & Communications; Earth Observation & Remote Sensing",https://spaceatlas.space/entity/also-space
 Antwerp Space,Private Company,Belgium,Antwerp,Europe,Communications & Connectivity; Avionics & Components; Ground Systems & Infrastructure,https://spaceatlas.space/entity/antwerp-space
+APO-GEE Engineering,Startup,Belgium,Seraing,Europe,"Avionics & Components; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/apo-gee-engineering
 Arcsec,Startup,Belgium,Leuven,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/arcsec
+BeBlue Cryotech,Startup,Belgium,Liège,Europe,Launch Vehicles & Propulsion; Manufacturing & Materials,https://spaceatlas.space/entity/beblue-cryotech
 Belgian Federal Science Policy Office (BELSPO),Government Agency,Belgium,Brussels,Europe,"Legal, Policy & Regulatory; Earth Observation & Remote Sensing",https://spaceatlas.space/entity/belgian-federal-science-policy-office-belspo
 Caeleste,Private Company,Belgium,Mechelen,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/caeleste
+Celestia Antwerp,Private Company,Belgium,Antwerp,Europe,Ground Systems & Infrastructure; Communications & Connectivity,https://spaceatlas.space/entity/celestia-antwerp
 Centre Spatial de Liège (CSL),Testing Facility,Belgium,Liège,Europe,Ground Systems & Infrastructure; Avionics & Components,https://spaceatlas.space/entity/centre-spatial-de-liege-csl
 Deltatec,Private Company,Belgium,Ans,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/deltatec
 Directorate-General for Defence Industry and Space (DG DEFIS),Government Agency,Belgium,Brussels,Europe,"Legal, Policy & Regulatory; Navigation & Positioning; Earth Observation & Remote Sensing",https://spaceatlas.space/entity/directorate-general-for-defence-industry-and-space-dg-defis
@@ -228,9 +232,13 @@ European Association of Remote Sensing Companies (EARSC),Industry Association,Be
 Europlanet Society,Non-profit,Belgium,Brussels,Europe,"Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/europlanet-society
 Flanders Space,Industry Association,Belgium,Antwerp,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/flanders-space
 Global Satellite Operators Association (GSOA),Industry Association,Belgium,Brussels,Europe,"Communications & Connectivity; Legal, Policy & Regulatory",https://spaceatlas.space/entity/global-satellite-operators-association-gsoa
+"Institute of Astronomy, KU Leuven",Academic Institution,Belgium,Leuven,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/institute-of-astronomy-ku-leuven
 Lambda-X,Private Company,Belgium,Nivelles,Europe,Avionics & Components; Earth Observation & Remote Sensing; Human Spaceflight & Life Support,https://spaceatlas.space/entity/lambda-x
+"Louvain4Space, UCLouvain",Academic Institution,Belgium,Louvain-la-Neuve,Europe,"Community, Education & Networks; Space Resources & Exploration",https://spaceatlas.space/entity/louvain4space-uclouvain
 Magics Technologies,Startup,Belgium,Geel,Europe,Avionics & Components,https://spaceatlas.space/entity/magics-technologies
+Micromega Dynamics,Private Company,Belgium,Fernelmont,Europe,Avionics & Components; Robotics & Automation,https://spaceatlas.space/entity/micromega-dynamics
 neXat,Private Company,Belgium,Brussels,Europe,Communications & Connectivity; Software & Data Analytics; Ground Systems & Infrastructure,https://spaceatlas.space/entity/nexat
+nxgsat,Startup,Belgium,Ghent,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/nxgsat
 OIP Space Instruments,Private Company,Belgium,Oudenaarde,Europe,Earth Observation & Remote Sensing; Avionics & Components; Space Resources & Exploration,https://spaceatlas.space/entity/oip-space-instruments
 QinetiQ Space,Private Company,Belgium,Kruibeke,Europe,Satellites & Spacecraft; Avionics & Components,https://spaceatlas.space/entity/qinetiq-space
 Rayference SRL,Private Company,Belgium,Brussels,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/rayference-srl
@@ -238,13 +246,17 @@ RHEA Group,Private Company,Belgium,Wavre,Europe,"Consulting, Advisory & Assuranc
 Royal Belgian Institute for Space Aeronomy (BIRA-IASB),Research Institution,Belgium,Uccle,Europe,Earth Observation & Remote Sensing; Space Resources & Exploration,https://spaceatlas.space/entity/royal-belgian-institute-for-space-aeronomy-bira-iasb
 Royal Observatory of Belgium (ROB),Research Institution,Belgium,Brussels,Europe,Space Resources & Exploration; Navigation & Positioning; Software & Data Analytics,https://spaceatlas.space/entity/royal-observatory-of-belgium-rob
 SABCA (Société Anonyme Belge de Constructions Aéronautiques),Private Company,Belgium,Brussels,Europe,Launch Vehicles & Propulsion; Manufacturing & Materials; Avionics & Components,https://spaceatlas.space/entity/sabca-societe-anonyme-belge-de-constructions-aeronautiques
+Safran Aero Boosters,Private Company,Belgium,Herstal,Europe,Launch Vehicles & Propulsion; Avionics & Components,https://spaceatlas.space/entity/safran-aero-boosters
 Septentrio,Private Company,Belgium,Leuven,Europe,Navigation & Positioning; Avionics & Components,https://spaceatlas.space/entity/septentrio
 Skywin – Wallonia Aerospace Cluster,Industry Association,Belgium,Louvain-la-Neuve,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/skywin-wallonia-aerospace-cluster
 SME4SPACE,Industry Association,Belgium,Leuven,Europe,"Community, Education & Networks; Legal, Policy & Regulatory",https://spaceatlas.space/entity/sme4space
+Solar-Terrestrial Centre of Excellence (STCE),Research Institution,Belgium,Uccle (Brussels),Europe,"Software & Data Analytics; Community, Education & Networks",https://spaceatlas.space/entity/solar-terrestrial-centre-of-excellence-stce
+Sonaca,Private Company,Belgium,Gosselies (Charleroi),Europe,Manufacturing & Materials; Satellites & Spacecraft; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/sonaca
 Space Applications Services (SpaceApps),Private Company,Belgium,Zaventem,Europe,Human Spaceflight & Life Support; Robotics & Automation; Software & Data Analytics,https://spaceatlas.space/entity/space-applications-services-spaceapps
 "Space sciences, Technologies and Astrophysics Research (STAR) Institute, University of Liège",Academic Institution,Belgium,Liège,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/space-sciences-technologies-and-astrophysics-research-star-institute-university-of-liege
 Spacebel,Private Company,Belgium,Liège,Europe,Software & Data Analytics; Ground Systems & Infrastructure,https://spaceatlas.space/entity/spacebel
 TUSK IC,Startup,Belgium,Antwerp,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/tusk-ic
+V2i,Testing Facility,Belgium,Angleur (Liège),Europe,"Ground Systems & Infrastructure; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/v2i
 Veoware Space,Startup,Belgium,Leuven,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/veoware-space
 VITO Remote Sensing,Research Institution,Belgium,Mol,Europe,Earth Observation & Remote Sensing; Software & Data Analytics; Ground Systems & Infrastructure,https://spaceatlas.space/entity/vito-remote-sensing
 von Karman Institute for Fluid Dynamics (VKI),Research Institution,Belgium,Sint-Genesius-Rode,Europe,"Launch Vehicles & Propulsion; Manufacturing & Materials; Community, Education & Networks",https://spaceatlas.space/entity/von-karman-institute-for-fluid-dynamics-vki
@@ -1607,12 +1619,14 @@ Asteroid Foundation,Non-profit,Luxembourg,Luxembourg,Europe,"Community, Educatio
 Astrobiome Space,Startup,Luxembourg,Luxembourg,Europe,Human Spaceflight & Life Support; Space Resources & Exploration,https://spaceatlas.space/entity/astrobiome-space
 Databourg Systems,Startup,Luxembourg,Luxembourg,Europe,Software & Data Analytics; Communications & Connectivity,https://spaceatlas.space/entity/databourg-systems
 Edge Aerospace,Startup,Luxembourg,Luxembourg,Europe,Avionics & Components,https://spaceatlas.space/entity/edge-aerospace
+EURO-COMPOSITES,Private Company,Luxembourg,Echternach,Europe,Manufacturing & Materials; Satellites & Spacecraft,https://spaceatlas.space/entity/euro-composites
 European Space Resources Innovation Centre (ESRIC),Research Institution,Luxembourg,Belvaux,Europe,"Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/european-space-resources-innovation-centre-esric
 Exobiosphere,Startup,Luxembourg,Esch-sur-Alzette,Europe,Human Spaceflight & Life Support,https://spaceatlas.space/entity/exobiosphere
 Flawless Photonics,Startup,Luxembourg,Luxembourg,Europe,Manufacturing & Materials; Communications & Connectivity,https://spaceatlas.space/entity/flawless-photonics
 GRADEL,Private Company,Luxembourg,Ellange,Europe,Manufacturing & Materials; Satellites & Spacecraft; Ground Systems & Infrastructure,https://spaceatlas.space/entity/gradel
 Groupement Luxembourgeois de l'Aéronautique et de l'Espace (GLAE),Industry Association,Luxembourg,Luxembourg,Europe,"Community, Education & Networks; Legal, Policy & Regulatory",https://spaceatlas.space/entity/groupement-luxembourgeois-de-l-aeronautique-et-de-l-espace-glae
 HITEC Luxembourg,Private Company,Luxembourg,Luxembourg,Europe,Ground Systems & Infrastructure; Communications & Connectivity,https://spaceatlas.space/entity/hitec-luxembourg
+IBISA,Startup,Luxembourg,Luxembourg,Europe,"Earth Observation & Remote Sensing; Finance, Insurance & Investment",https://spaceatlas.space/entity/ibisa
 Kleos Space,Private Company,Luxembourg,Luxembourg City,Europe,Earth Observation & Remote Sensing; Communications & Connectivity,https://spaceatlas.space/entity/kleos-space
 LSA (Luxembourg Space Agency),Government Agency,Luxembourg,Luxembourg City,Europe,Satellites & Spacecraft; Space Resources & Exploration,https://spaceatlas.space/entity/lsa-luxembourg-space-agency
 LuxGovSat (GovSat),Private Company,Luxembourg,Luxembourg,Europe,Communications & Connectivity; Satellites & Spacecraft,https://spaceatlas.space/entity/luxgovsat-govsat
@@ -1623,9 +1637,12 @@ ODYSSEUS Space,Startup,Luxembourg,Sanem,Europe,Ground Systems & Infrastructure,h
 OffWorld Europe,Startup,Luxembourg,Luxembourg,Europe,Space Resources & Exploration; Robotics & Automation,https://spaceatlas.space/entity/offworld-europe
 OI,Startup,Luxembourg,Luxembourg,Europe,In-Orbit Services & Sustainability; Software & Data Analytics,https://spaceatlas.space/entity/oi
 OQ Technology,Startup,Luxembourg,Leudelange,Europe,Communications & Connectivity; Satellites & Spacecraft,https://spaceatlas.space/entity/oq-technology
+Orbital Network ASBL,Non-profit,Luxembourg,Luxembourg,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/orbital-network-asbl
 Polimak Space,Startup,Luxembourg,Esch-sur-Alzette,Europe,Space Resources & Exploration,https://spaceatlas.space/entity/polimak-space
 RespectUs,Startup,Luxembourg,Luxembourg,Europe,"Legal, Policy & Regulatory; Software & Data Analytics",https://spaceatlas.space/entity/respectus
+RSS-Hydro,Private Company,Luxembourg,Dudelange,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/rss-hydro
 SES,Private Company,Luxembourg,Betzdorf,Europe,Communications & Connectivity; Satellites & Spacecraft,https://spaceatlas.space/entity/ses
+"Signal Processing and Communications Research Group (SIGCOM), SnT – University of Luxembourg",Academic Institution,Luxembourg,Luxembourg,Europe,Communications & Connectivity,https://spaceatlas.space/entity/signal-processing-and-communications-research-group-sigcom-snt-university-of-luxembourg
 Space Cargo Unlimited,Startup,Luxembourg,Foetz,Europe,In-Orbit Services & Sustainability; Manufacturing & Materials,https://spaceatlas.space/entity/space-cargo-unlimited
 "Space Robotics Research Group (SpaceR), SnT – University of Luxembourg",Academic Institution,Luxembourg,Luxembourg,Europe,Robotics & Automation; Space Resources & Exploration; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/space-robotics-research-group-spacer-snt-university-of-luxembourg
 Spacebackend,Startup,Luxembourg,Esch-sur-Alzette,Europe,Software & Data Analytics; Satellites & Spacecraft,https://spaceatlas.space/entity/spacebackend
@@ -1668,31 +1685,40 @@ High Energy Stereoscopic System (H.E.S.S.),Research Institution,Namibia,Khomas H
 "NCRST (Namibia Commission on Research, Science and Technology)",Government Agency,Namibia,Windhoek,Africa,Earth Observation & Remote Sensing; Ground Systems & Infrastructure,https://spaceatlas.space/entity/ncrst-namibia-commission-on-research-science-and-technology
 Antarikchya Pratisthan Nepal (APN),Non-profit,Nepal,Kathmandu,Asia,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/antarikchya-pratisthan-nepal-apn
 Nepal Astronomical Society (NASO),Non-profit,Nepal,Kathmandu,Asia,"Community, Education & Networks",https://spaceatlas.space/entity/nepal-astronomical-society-naso
+2C Degrees,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/2c-degrees
 Airborne,Private Company,Netherlands,The Hague,Europe,Manufacturing & Materials; Avionics & Components,https://spaceatlas.space/entity/airborne
 Arceon,Startup,Netherlands,Delft,Europe,Manufacturing & Materials; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/arceon
 Aster,Non-profit,Netherlands,Eindhoven,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/aster
 ASTRON – Netherlands Institute for Radio Astronomy,Research Institution,Netherlands,Dwingeloo,Europe,Space Resources & Exploration; Ground Systems & Infrastructure; Avionics & Components,https://spaceatlas.space/entity/astron-netherlands-institute-for-radio-astronomy
 AstroWorks,Private Company,Netherlands,Amsterdam,Europe,"Consulting, Advisory & Assurance",https://spaceatlas.space/entity/astroworks
+ATG Europe,Private Company,Netherlands,Noordwijk,Europe,"Consulting, Advisory & Assurance; Satellites & Spacecraft",https://spaceatlas.space/entity/atg-europe
+BlackShore,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/blackshore
 Bradford Space,Private Company,Netherlands,Heerle,Europe,Launch Vehicles & Propulsion; Avionics & Components,https://spaceatlas.space/entity/bradford-space
 C.A. Muller Radio Astronomy Station (CAMRAS),Non-profit,Netherlands,Dwingeloo,Europe,"Community, Education & Networks; Ground Systems & Infrastructure",https://spaceatlas.space/entity/c-a-muller-radio-astronomy-station-camras
+Caeli,Startup,Netherlands,Amsterdam,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/caeli
 Celestia Satellite Test & Simulation (Celestia STS),Private Company,Netherlands,Noordwijk,Europe,Ground Systems & Infrastructure; Communications & Connectivity,https://spaceatlas.space/entity/celestia-satellite-test-simulation-celestia-sts
 cosine Remote Sensing,Private Company,Netherlands,Leiden,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/cosine-remote-sensing
 Da Vinci Satellite,Non-profit,Netherlands,Delft,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/da-vinci-satellite
+"Delfi Program, Delft University of Technology",Academic Institution,Netherlands,Delft,Europe,"Satellites & Spacecraft; Community, Education & Networks",https://spaceatlas.space/entity/delfi-program-delft-university-of-technology
 Delft Aerospace Rocket Engineering (DARE),Non-profit,Netherlands,Delft,Europe,"Launch Vehicles & Propulsion; Community, Education & Networks",https://spaceatlas.space/entity/delft-aerospace-rocket-engineering-dare
 Delta-Utec Space,Private Company,Netherlands,Leiden,Europe,"Consulting, Advisory & Assurance; Software & Data Analytics",https://spaceatlas.space/entity/delta-utec-space
 eLEAF,Private Company,Netherlands,Wageningen,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/eleaf
 ESA BIC Noordwijk,Incubator/Accelerator,Netherlands,Noordwijk,Europe,"Community, Education & Networks; Finance, Insurance & Investment",https://spaceatlas.space/entity/esa-bic-noordwijk
+European Test Services (ETS) B.V.,Testing Facility,Netherlands,Noordwijk,Europe,"Ground Systems & Infrastructure; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/european-test-services-ets-b-v
 "Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente",Academic Institution,Netherlands,Enschede,Europe,"Earth Observation & Remote Sensing; Community, Education & Networks",https://spaceatlas.space/entity/faculty-of-geo-information-science-and-earth-observation-itc-university-of-twente
 FSO Instruments,Startup,Netherlands,Delft,Europe,Communications & Connectivity; Avionics & Components,https://spaceatlas.space/entity/fso-instruments
 GeoKapti B.V.,Private Company,Netherlands,The Hague,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/geokapti-b-v
 Groundstation.Space,Non-profit,Netherlands,Noordwijk,Europe,"Community, Education & Networks; Earth Observation & Remote Sensing",https://spaceatlas.space/entity/groundstation-space
+Hiber,Private Company,Netherlands,Amsterdam,Europe,Communications & Connectivity; Software & Data Analytics,https://spaceatlas.space/entity/hiber
 Hydramo,Startup,Netherlands,Rotterdam,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/hydramo
 International Association for the Advancement of Space Safety (IAASS),Non-profit,Netherlands,Noordwijk,Europe,"In-Orbit Services & Sustainability; Human Spaceflight & Life Support; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/international-association-for-the-advancement-of-space-safety-iaass
 "International Institute of Air and Space Law (IIASL), Leiden University",Academic Institution,Netherlands,Leiden,Europe,"Legal, Policy & Regulatory; Community, Education & Networks",https://spaceatlas.space/entity/international-institute-of-air-and-space-law-iiasl-leiden-university
 ISISPACE Group (Innovative Solutions In Space),Private Company,Netherlands,Delft,Europe,Satellites & Spacecraft; Avionics & Components; Launch Vehicles & Propulsion,https://spaceatlas.space/entity/isispace-group-innovative-solutions-in-space
 Ivent Mobile BV,Private Company,Netherlands,Baarn,Europe,Communications & Connectivity; Software & Data Analytics,https://spaceatlas.space/entity/ivent-mobile-bv
 Joint Institute for VLBI ERIC (JIVE),Research Institution,Netherlands,Dwingeloo,Europe,Ground Systems & Infrastructure; Software & Data Analytics,https://spaceatlas.space/entity/joint-institute-for-vlbi-eric-jive
+KEC,Private Company,Netherlands,Riel,Europe,"Consulting, Advisory & Assurance",https://spaceatlas.space/entity/kec
 Lens R&D,Private Company,Netherlands,Noordwijk,Europe,Avionics & Components,https://spaceatlas.space/entity/lens-r-d
+LioniX International,Private Company,Netherlands,Enschede,Europe,Avionics & Components; Communications & Connectivity,https://spaceatlas.space/entity/lionix-international
 Lunar Zebro,Non-profit,Netherlands,Delft,Europe,"Robotics & Automation; Space Resources & Exploration; Community, Education & Networks",https://spaceatlas.space/entity/lunar-zebro
 Marmoris B.V.,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing,https://spaceatlas.space/entity/marmoris-b-v
 Meteory,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/meteory
@@ -1702,6 +1728,8 @@ Netherlands Space Society (NVR),Non-profit,Netherlands,Noordwijk,Europe,"Communi
 NL Space Campus,Incubator/Accelerator,Netherlands,Noordwijk,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/nl-space-campus
 Orbital Eye,Private Company,Netherlands,Delft,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/orbital-eye
 Overstory,Startup,Netherlands,Amsterdam,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/overstory
+PhotonFirst Technologies,Private Company,Netherlands,Alkmaar,Europe,Avionics & Components; Manufacturing & Materials,https://spaceatlas.space/entity/photonfirst-technologies
+"Radboud Radio Lab, Radboud University",Research Institution,Netherlands,Nijmegen,Europe,Space Resources & Exploration; Avionics & Components,https://spaceatlas.space/entity/radboud-radio-lab-radboud-university
 Revolv Space,Startup,Netherlands,Noordwijk,Europe,Avionics & Components; Satellites & Spacecraft,https://spaceatlas.space/entity/revolv-space
 Royal Netherlands Aerospace Centre (NLR),Research Institution,Netherlands,Amsterdam,Europe,"Satellites & Spacecraft; Launch Vehicles & Propulsion; Consulting, Advisory & Assurance",https://spaceatlas.space/entity/royal-netherlands-aerospace-centre-nlr
 Royal Netherlands Meteorological Institute (KNMI) – R&D Satellite Observations,Government Agency,Netherlands,De Bilt,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/royal-netherlands-meteorological-institute-knmi-r-d-satellite-observations
@@ -1709,18 +1737,23 @@ S[&]T (Science [&] Technology),Private Company,Netherlands,Delft,Europe,Software
 SarVision BV,Private Company,Netherlands,Wageningen,Europe,Earth Observation & Remote Sensing,https://spaceatlas.space/entity/sarvision-bv
 Satelligence,Startup,Netherlands,Utrecht,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/satelligence
 satsearch,Startup,Netherlands,Noordwijk,Europe,"Software & Data Analytics; Media, Marketing & Communications",https://spaceatlas.space/entity/satsearch
+Sensar,Private Company,Netherlands,Rijswijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/sensar
 SkyGeo,Private Company,Netherlands,Delft,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/skygeo
+Solidflow B.V.,Startup,Netherlands,Noordwijk,Europe,Launch Vehicles & Propulsion; Avionics & Components; In-Orbit Services & Sustainability,https://spaceatlas.space/entity/solidflow-b-v
 Space Cowboys (BNR),Media & Publications,Netherlands,,Europe,"Media, Marketing & Communications",https://spaceatlas.space/entity/space-cowboys-bnr
 Space Expo,Non-profit,Netherlands,Noordwijk,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/space-expo
+Space Society Twente,Non-profit,Netherlands,Enschede,Europe,"Community, Education & Networks; Launch Vehicles & Propulsion",https://spaceatlas.space/entity/space-society-twente
 Space4Good,Startup,Netherlands,The Hague,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/space4good
 SpaceNed,Industry Association,Netherlands,Noordwijk,Europe,"Community, Education & Networks",https://spaceatlas.space/entity/spacened
 Spatiali.se,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/spatiali-se
 SpectraWorks,Startup,Netherlands,Noordwijk,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/spectraworks
+Spheer,Startup,Netherlands,Groningen,Europe,Earth Observation & Remote Sensing; Software & Data Analytics,https://spaceatlas.space/entity/spheer
 SPHERICAL,Startup,Netherlands,Rotterdam,Europe,Avionics & Components,https://spaceatlas.space/entity/spherical
 SRON Netherlands Institute for Space Research,Research Institution,Netherlands,Leiden,Europe,Space Resources & Exploration; Earth Observation & Remote Sensing; Avionics & Components,https://spaceatlas.space/entity/sron-netherlands-institute-for-space-research
 Stellar Space Industries,Private Company,Netherlands,Leiden,Europe,Manufacturing & Materials; Avionics & Components,https://spaceatlas.space/entity/stellar-space-industries
 T-Minus Engineering,Private Company,Netherlands,Delft,Europe,Launch Vehicles & Propulsion,https://spaceatlas.space/entity/t-minus-engineering
 Team VOID,Non-profit,Netherlands,Eindhoven,Europe,"Launch Vehicles & Propulsion; Community, Education & Networks",https://spaceatlas.space/entity/team-void
+Tiny Telescope,Startup,Netherlands,Dwingeloo,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/tiny-telescope
 TNO Space,Research Institution,Netherlands,Delft,Europe,Avionics & Components; Earth Observation & Remote Sensing,https://spaceatlas.space/entity/tno-space
 TU Delft Space Institute,Academic Institution,Netherlands,Delft,Europe,Satellites & Spacecraft; Earth Observation & Remote Sensing; Robotics & Automation,https://spaceatlas.space/entity/tu-delft-space-institute
 Turtle Island Space,Startup,Netherlands,Leiden,Europe,"Community, Education & Networks; Ground Systems & Infrastructure",https://spaceatlas.space/entity/turtle-island-space
